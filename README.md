@@ -25,3 +25,18 @@ Then ask: *What was Norris's fastest lap in the 2025 Australian Grand Prix?*
 | `.claude/agents/` | One Markdown file per agent: its tools and its instructions |
 | `evals/` | Test questions with known answers |
 | `CLAUDE.md` | The plan and progress |
+
+## How I set up Git
+
+```bash
+# Create the GitHub repo and link it to this folder (once)
+gh repo create agentic-f1-data-project --private --source=. --remote=origin
+
+# Save your work
+git add .
+git status    # check the list before committing
+git commit -m "Add chief of staff and pace analyst agents"
+
+# Upload it (first push only; after that, just: git push)
+git push -u origin main
+```
