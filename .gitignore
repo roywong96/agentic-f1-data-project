@@ -1,0 +1,19 @@
+# Python environment
+.venv/
+__pycache__/
+.ruff_cache/
+.pytest_cache/
+
+# OpenF1 download cache and agent run logs
+cache/
+runs/
+
+# Secrets and personal Claude Code settings
+.env
+.claude/settings.local.json
+
+# CLAUDE settings
+CLAUDE.md
+
+# Mac junk
+.DS_Store
